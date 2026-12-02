@@ -18,8 +18,6 @@ Below is the list of documented SOC alert investigations currently available in 
 | **92** | `SOC145` | Ransomware Detected | [View Walkthrough](./LetsDefend_SOC_Walkthrough_92_SOC145.md) |
 | **N/A** | `SOC282` | Phishing Alert | [View Walkthrough](./LetsDefend_SOC_Walkthrough_SOC282.md) |
 
-> **Note:** Make sure the links in the table above match your exact filenames if any titles were truncated in the repository view.
-
 ---
 
 ## 🔍 Investigation Methodology
@@ -43,7 +41,3 @@ Every walkthrough in this repository follows a structured Security Operations Ce
 * **Network & Header Analysis:** MXToolbox, CyberChef, Whois
 
 ---
-
-## 🤝 Connect & Feedback
-
-Feel free to explore the write-ups, open an issue if you have questions or alternative investigation approaches, or connect with me on GitHub [@hassensaddour](https://github.com/hassensaddour)!
