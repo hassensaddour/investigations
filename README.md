@@ -18,6 +18,7 @@ Below is the list of documented SOC alert investigations currently available in 
 | **92** | `SOC145` | Ransomware Detected | [View Walkthrough](./LetsDefend_SOC_Walkthrough_92_SOC145.md) |
 | **N/A** | `SOC282` | Phishing Alert | [View Walkthrough](./LetsDefend_SOC_Walkthrough_SOC282.md) |
 | **320** | `SOC342` | Web Attack | [View Walkthrough](./LetsDefend_SOC_Walkthrough_320_SOC342.md) |
+| **36** | `SOC104` | Malware Detected | [View Walkthrough](./LetsDefend_SOC_Walkthrough_36_SOC104.md) |
 
 ---
 
